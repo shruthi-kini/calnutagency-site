@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://calnutagency.com/sitemap.xml
